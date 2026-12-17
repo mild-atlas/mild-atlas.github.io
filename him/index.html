@@ -1,8 +1,18 @@
 <!DOCTYPE html>
+<!--
+  ------------------------------------------------------------
+  © 2026 mild-atlas · 你有多喜欢他
+  原创作品 · 保留所有权利
+  未经许可，请勿复制、镜像、转载或用于任何商业用途。
+  Original work by mild-atlas. All rights reserved.
+  ------------------------------------------------------------
+-->
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=5,user-scalable=yes,viewport-fit=cover">
+<meta name="author" content="mild-atlas">
+<meta name="copyright" content="© 2026 mild-atlas · 原创作品，保留所有权利">
 <meta name="theme-color" content="#FBF7F4">
 <title>你有多喜欢他 · 心动指数测试</title>
 <style>
@@ -643,6 +653,23 @@ function draw(){
 $('go').onclick = ()=>{ idx=0; score=0; answers.fill(null); show('quiz'); render(); };
 $('back').onclick = ()=>{ if(idx>0 && !locked){ idx--; render(); } };
 $('again').onclick = ()=>{ idx=0; score=0; answers.fill(null); show('home'); };
+</script>
+<script>
+/* © 2026 mild-atlas · 原创保护 */
+(function(){
+  try{ if (window.top !== window.self) window.top.location = window.self.location; }catch(_){}
+  document.addEventListener('contextmenu', function(e){
+    if (e.target && e.target.closest && e.target.closest('img,canvas')) return;
+    e.preventDefault();
+  }, false);
+  document.addEventListener('keydown', function(e){
+    var k = e.keyCode || e.which, ctrl = e.ctrlKey || e.metaKey;
+    if (k === 123) { e.preventDefault(); return false; }
+    if (ctrl && e.shiftKey && (k === 73 || k === 74 || k === 67)) { e.preventDefault(); return false; }
+    if (ctrl && (k === 85 || k === 83)) { e.preventDefault(); return false; }
+  }, false);
+  document.addEventListener('dragstart', function(e){ if (e.target && e.target.tagName === 'IMG') e.preventDefault(); }, false);
+})();
 </script>
 </body>
 </html>
